@@ -16,6 +16,8 @@ target_link_libraries(triton-opt PRIVATE
   MLIROptLib
   MLIRPass
   MLIRTransforms
+  # Add support for dynamic libraries
+  LLVMSupport
 )
 
 mlir_check_all_link_libraries(triton-opt)
